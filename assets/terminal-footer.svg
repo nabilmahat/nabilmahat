@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 205" width="100%" role="img" aria-label="Footer CTA and TERMINAL.SH Identity Block">
+  <defs>
+    <pattern id="hazard2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="16" fill="#0A0A0A"/>
+      <rect x="8" width="8" height="16" fill="#C8FF2E"/>
+    </pattern>
+    <pattern id="dotFoot" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0A0A0A" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1116" height="200" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/>
+
+  <!-- Left CTA Panel -->
+  <rect x="2" y="2" width="380" height="200" fill="#C8FF2E" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="26" y="44" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">LET'S BUILD</text>
+  <text x="26" y="72" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="25" font-weight="900" fill="#0A0A0A">SOMETHING SCALABLE.</text>
+  <text x="26" y="102" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0A0A0A">Open to Senior/Staff Engineering, AI Systems</text>
+  <text x="26" y="118" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0A0A0A">Architecture &amp; Web3 Infrastructure roles.</text>
+  <rect x="26" y="138" width="176" height="36" fill="#0A0A0A"/>
+  <text x="114" y="160" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#FFFFFF">MNABILMAHAT@GMAIL ›</text>
+  <rect x="266" y="176" width="116" height="26" fill="url(#hazard2)" stroke="#0A0A0A" stroke-width="2"/>
+
+  <!-- Center TERMINAL.SH -->
+  <rect x="382" y="2" width="490" height="200" fill="#F4F4F0" stroke="#0A0A0A" stroke-width="3"/>
+  <rect x="382" y="2" width="490" height="200" fill="url(#dotFoot)"/>
+  <rect x="404" y="22" width="450" height="164" fill="#0A0A0A"/>
+  <rect x="400" y="18" width="450" height="164" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+  <rect x="400" y="18" width="450" height="26" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="2"/>
+  <text x="412" y="35" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#FFFFFF">TERMINAL.SH</text>
+  <text x="838" y="35" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#FFFFFF">_ □ ×</text>
+
+  <text x="414" y="64" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0A0A0A"><tspan fill="#0F3BFF" font-weight="700">$</tspan> whoami</text>
+  <text x="414" y="80" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">&gt; Senior Software Engineer · AI, Web3 &amp; Distributed Systems</text>
+  <text x="414" y="100" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0A0A0A"><tspan fill="#0F3BFF" font-weight="700">$</tspan> infra_ops</text>
+  <text x="414" y="116" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">&gt; AWS EC2: Self-hosted MongoDB &amp; EVM nodes (Geth / JSON-RPC)</text>
+  <text x="414" y="136" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#0A0A0A"><tspan fill="#0F3BFF" font-weight="700">$</tspan> tracks &amp; masking</text>
+  <text x="414" y="152" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">&gt; JOB_WORK = 17 featured (25+ KB) // SIDE_IDEAS = 6 // NDA = MASKED</text>
+  <rect x="414" y="162" width="8" height="12" fill="#0A0A0A"/>
+
+  <!-- Right End Card -->
+  <rect x="872" y="2" width="246" height="200" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/>
+  <text x="892" y="46" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">CYBER</text>
+  <text x="892" y="72" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="22" font-weight="900" fill="#0F3BFF">BRUTALIST_</text>
+  <text x="892" y="104" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">Zero fabricated metrics.</text>
+  <text x="892" y="120" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">Deterministic fallbacks &amp;</text>
+  <text x="892" y="136" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#4A4A4A">clean failure boundaries.</text>
+  <rect x="892" y="156" width="202" height="24" fill="#F4F4F0" stroke="#0A0A0A" stroke-width="1.5"/>
+  <text x="993" y="172" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#0A0A0A">nabil-mahat-works.web.app ↗</text>
+</svg>

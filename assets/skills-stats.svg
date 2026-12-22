@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 270" width="100%" role="img" aria-label="SKILLS.EXE and STATS.JSON Cyberbrutalist Profile Widgets">
+  <!-- Left Window: SKILLS.EXE -->
+  <rect x="6" y="6" width="650" height="258" fill="#0A0A0A"/>
+  <rect x="2" y="2" width="650" height="258" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect x="2" y="2" width="650" height="30" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="16" y="21" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#FFFFFF">SKILLS.EXE // VERIFIED CAPABILITIES</text>
+  <text x="638" y="21" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#FFFFFF">_ □ ×</text>
+
+  <!-- Skill 1: 11/12 -->
+  <text x="20" y="54" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0A0A0A">BACKEND, QUEUES &amp; DISTRIBUTED SYSTEMS</text>
+  <text x="632" y="54" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F3BFF">11/12</text>
+  <text x="20" y="69" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#4A4A4A">Go (Gin/Fiber/Chi), Java (Spring Cloud/Batch), Python (FastAPI), RabbitMQ, Celery, Quartz</text>
+  <g transform="translate(20,76)">
+    <rect x="0" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="51" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="102" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="153" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="204" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="255" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="306" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="357" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="408" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="459" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="510" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="561" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+  </g>
+
+  <!-- Skill 2: 10/12 -->
+  <text x="20" y="108" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0A0A0A">CLOUD INFRA, DATA &amp; SECURITY</text>
+  <text x="632" y="108" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F3BFF">10/12</text>
+  <text x="20" y="123" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#4A4A4A">AWS EC2 (Self-Hosted MongoDB &amp; Geth), PostgreSQL RLS, AWS KMS, Terraform, Redis, Qdrant</text>
+  <g transform="translate(20,130)">
+    <rect x="0" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="51" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="102" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="153" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="204" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="255" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="306" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="357" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="408" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="459" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="510" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="561" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+  </g>
+
+  <!-- Skill 3: 10/12 -->
+  <text x="20" y="162" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0A0A0A">SMART CONTRACTS, CRYPTOGRAPHY &amp; WEB3</text>
+  <text x="632" y="162" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F3BFF">10/12</text>
+  <text x="20" y="177" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#4A4A4A">Solidity (Foundry/Hardhat), Rust (Anchor), EIP-712/1271, BIP-39/44/84, Merkle, IPFS</text>
+  <g transform="translate(20,184)">
+    <rect x="0" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="51" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="102" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="153" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="204" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="255" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="306" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="357" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="408" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="459" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="510" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="561" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+  </g>
+
+  <!-- Skill 4: 10/12 -->
+  <text x="20" y="216" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0A0A0A">FRONTEND REVAMPS, MOBILE &amp; AI APPS</text>
+  <text x="632" y="216" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#0F3BFF">10/12</text>
+  <text x="20" y="231" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#4A4A4A">Next.js 15/16, Vue 2→3 + Pinia, Angular 17, Flutter, Kotlin Compose, BM25 + Vector RRF</text>
+  <g transform="translate(20,238)">
+    <rect x="0" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="51" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="102" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="153" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="204" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="255" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="306" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="357" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="408" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="459" width="46" height="10" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="510" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+    <rect x="561" width="46" height="10" fill="#E8E8E4" stroke="#0A0A0A" stroke-width="1.2"/>
+  </g>
+
+  <!-- Right Window: STATS.JSON -->
+  <rect x="678" y="6" width="438" height="258" fill="#0A0A0A"/>
+  <rect x="674" y="2" width="438" height="258" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.5"/>
+  <rect x="674" y="2" width="438" height="30" fill="#C8FF2E" stroke="#0A0A0A" stroke-width="2.5"/>
+  <text x="688" y="21" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#0A0A0A">STATS.JSON</text>
+  <text x="1098" y="21" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" fill="#0A0A0A">_ □ ×</text>
+
+  <!-- 2x2 Grid Dividers -->
+  <line x1="893" y1="32" x2="893" y2="260" stroke="#0A0A0A" stroke-width="2.5"/>
+  <line x1="674" y1="146" x2="1112" y2="146" stroke="#0A0A0A" stroke-width="2.5"/>
+
+  <!-- Cell 1 -->
+  <text x="696" y="88" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">25+</text>
+  <text x="696" y="114" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#4A4A4A">SYSTEMS &amp; BLUEPRINTS</text>
+  <rect x="852" y="54" width="20" height="20" fill="#0F3BFF" stroke="#0A0A0A" stroke-width="1.5"/>
+
+  <!-- Cell 2 -->
+  <text x="915" y="88" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">10+</text>
+  <text x="915" y="114" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#4A4A4A">CORE LANGUAGES</text>
+  <rect x="1071" y="54" width="20" height="20" fill="#C8FF2E" stroke="#0A0A0A" stroke-width="1.5"/>
+
+  <!-- Cell 3 -->
+  <text x="696" y="202" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">12</text>
+  <text x="696" y="228" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#4A4A4A">BRIDGE NETWORKS</text>
+  <rect x="852" y="168" width="20" height="20" fill="#C8FF2E" stroke="#0A0A0A" stroke-width="1.5"/>
+
+  <!-- Cell 4 -->
+  <text x="915" y="202" font-family="'Arial Black', 'Segoe UI', sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">9</text>
+  <text x="915" y="228" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#4A4A4A">BAAS MICROSERVICES</text>
+  <rect x="1071" y="168" width="20" height="20" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.5"/>
+</svg>
